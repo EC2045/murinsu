@@ -6,20 +6,20 @@ nav.archive = Archive
 nav.contact = Contact
 nav.inquiry = Inquiry
 
-hero.profile.1 = 追求 する no wa、<br><span class="text-zinc-400 italic font-normal">たしか na いわかん</span> to ぎじゅつ。
-hero.profile.2 = T.S wa、Digital no 地平 de「いみ ga のり 美学」to「きのう し のり 合理性」wo 統合 する。
+hero.profile.1 = ついきゅう する no wa、<br><span class="text-zinc-400 italic font-normal">たしか na いわかん</span> to ぎじゅつ。
+hero.profile.2 = T.S wa、Digital no ちへい de「いみ ga のり びがく」to「きのう し のり ごうりせい」wo とうごう する。
 
 hero.works.language = NEW LANGUAGE: OS-V
 hero.works.mainproject = MAIN PROJECT
-hero.works.project.waonjinkoku = 和温陣国
+hero.works.project.waonjinkoku = わおんじんこく
 about.profile.country = Country of Origin
 about.profile.specialty = Specialty
 about.profile.language = Language
-about.profile.country.1 = 和温陣国 (じしょう)
+about.profile.country.1 = わおんじんこく (じしょう)
 about.profile.specialty.1 = おんみつ・そんざいかん no まっしょう
-about.profile.language.1 = 東暦日本語 / Binary / OS-V (Original)
+about.profile.language.1 = にほんご / Binary / OS-V (Original)
 about.philosophy.title = シずか naru かおす no こうちく
-about.philosophy.1 = えぐい ほど うすい そんざいかん wo ぶき ni、じったい ga のり Project ni じゅうじ。<br>「きのう できた こと ga きょう でき のり」って いう 動的 na ふかくじつせい wo しんじょう ni してる。<br>最新 no せいかぶつ to して、どくじ no ぶんぽう wo もつ 新言語「OS-V」wo かいはつ する Keri。
+about.philosophy.1 = えぐい ほど うすい そんざいかん wo ぶき ni、じったい ga のり Project ni じゅうじ。<br>「きのう できた こと ga きょう でき のり」って いう どうてき na ふかくじつせい wo しんじょう ni してる。<br>さいしん　no せいかぶつ to して、どくじ no ぶんぽう wo もつ 新言語「OS-V」wo かいはつ する Keri。
 
 works.title = シかく てき だんぺん
 art.hand.title = むげん no れんさ to じこ no かくさん
