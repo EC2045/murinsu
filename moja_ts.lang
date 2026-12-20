@@ -1,64 +1,64 @@
-nav.profile = Profile
-nav.works = Works
-nav.philosophy = Philosophy
-nav.skills = Skills
-nav.archive = Archive
-nav.contact = Contact
-nav.inquiry = Inquiry
+nav.profile = じこしょうかい
+nav.works = さくひん
+nav.philosophy = しそう
+nav.skills = とくぎ
+nav.archive = きろく
+nav.contact = れんらく
+nav.inquiry = といあわせ
 
-hero.profile.1 = ついきゅう する no wa、<br><span class="text-zinc-400 italic font-normal">たしか na いわかん</span> to ぎじゅつ。
-hero.profile.2 = T.S wa、Digital no ちへい de「いみ ga のり びがく」to「きのう し のり ごうりせい」wo とうごう する。
+hero.profile.1 = おいもとめる no wa、<br><span class="text-zinc-400 italic font-normal">まじ たしかな いわかん</span> to ぎじゅつ。
+hero.profile.2 = T.S wa、Dejitaru no ちへい de「いみ wo もた のり びがく」to「きのう し のり ごうりせい」wo ひとつに まとめてる。
 
-hero.works.language = NEW LANGUAGE: OS-V
-hero.works.mainproject = MAIN PROJECT
+hero.works.language = しんげんご OS-V
+hero.works.mainproject = おもな けいかく
 hero.works.project.waonjinkoku = わおんじんこく
-about.profile.country = Country of Origin
-about.profile.specialty = Specialty
-about.profile.language = Language
-about.profile.country.1 = わおんじんこく (じしょう)
-about.profile.specialty.1 = おんみつ・そんざいかん no まっしょう
-about.profile.language.1 = にほんご / Binary / OS-V (Original)
-about.philosophy.title = シずか naru かおす no こうちく
-about.philosophy.1 = えぐい ほど うすい そんざいかん wo ぶき ni、じったい ga のり Project ni じゅうじ。<br>「きのう できた こと ga きょう でき のり」って いう どうてき na ふかくじつせい wo しんじょう ni してる。<br>さいしん　no せいかぶつ to して、どくじ no ぶんぽう wo もつ 新言語「OS-V」wo かいはつ する Keri。
+about.profile.country = しゅっしんこく
+about.profile.specialty = とくぎ
+about.profile.language = げんご
+about.profile.country.1 = わおんじんこく（じしょう）
+about.profile.specialty.1 = おんみつ・そんざいかん wo けしさるの がちで とくい
+about.profile.language.1 = にほんご / Bainari / OS-V（どくじ）
+about.philosophy.title = しずかすぎる こんとん no こうちく
+about.philosophy.1 = そんざいかん ga えぐい ほど うすい no wo ぶき ni、からっぽな けいかく ni がちで とりくんでる。<br>「きのう できた こと ga きょう wa でき のり」っていう、いつも ゆれうごく ふかくじつせい ga しんじょう。<br>そうれ、さいしん no せいか ga、どくじ no ぶんぽうたいけい wo もつ しんげんご「OS-V」。がちで かいはつ した Keri。
 
-works.title = シかく てき だんぺん
+works.title = しかくてきな だんぺんたち
 art.hand.title = むげん no れんさ to じこ no かくさん
-art.hand.description = じこ no きょうかいせん ga あいまい ni なって、むげん ni ぞうしょく していく「せつぞく」e no かつぼう to きょうふ。
-art.hand.name = 手.png
+art.hand.description = じぶん no きょうかいせん ga ぼやけて、むげんに ふえてく「せつぞく」。それ wo えぐい ほど ほしがる きもち to こわさ。
+art.hand.name = て.png
 
-art.wall.title = そんざい no むシ ni たいする こうぎ
-art.wall.description = あたりまえ ni ある きょうかいせん wo さいにんシき させる ため no、シずか na さけび
-art.wall.name = 壁を無視しないでください.png
+art.wall.title = そんざい no むし ni たいする こうぎ
+art.wall.description = あたりまえに ある きょうかいせん wo ちゃんと みてほしい。そんな しずかな さけび。
+art.wall.name = かべ wo むし し のりで ください.png
 
-art.opendoor.title = ぎそう された か のう せい
-art.opendoor.description = ひらかれてる よう de いて、けっして こえられ のり じょうほう no しょうへき。
-art.opendoor.name = 開いているふりをするドア.png
+art.opendoor.title = ぎそう された かのうせい
+art.opendoor.description = ひらいてるっぽいのに、どうやっても こえられ のり。そんな じょうほう no しょうへき。
+art.opendoor.name = ひらいてる ふり wo する Doa.png
 
 art.closedoor.title = ぎぞう された ぜつぼう
-art.closedoor.description = とじてる よう de、こえる こと ga できる じょうほう no しょうへき no ばぐ げんかく
-art.closedoor.name = 閉じてるふりをするドア.png
+art.closedoor.description = とじてるっぽいのに、じつ wa こえられる。そんな じょうほう no しょうへき ga みせる げんかく。
+art.closedoor.name = とじてる ふり wo する Doa.png
 
-art.dontrunwall.title = すいちょく ほうこう e no きりつ
-art.dontrunwall.description = じゅうりょく to かんしゅう ni あらがう もの e no、めっちゃ ばぐ de りふじん na きんシ めいれい。
-art.dontrunwall.name = 壁を走るな.png
+art.dontrunwall.title = すいちょくほうこう e no きりつ
+art.dontrunwall.description = じゅうりょく to かんしゅう ni あらがう ひと e no、えぐい ほど りふじんな きんしめいれい。
+art.dontrunwall.name = かべ wo はしる のり.png
 
 art.dontsiton.title = ほうこう no ちがい
-art.dontsiton.description = うえ to した、どっち ga ただしい no？ その とい no こたえ wa とざされる Keri
-art.dontsiton.name = 天井に座らないでください.png
+art.dontsiton.description = うえ to した、どっち ga ただしい no？ その こたえ wa とざされた Keri。
+art.dontsiton.name = てんじょう ni すわら のりで ください.png
 
-art.dontchangebody.title = それ wa ましん だ。
-art.dontchangebody.description = にんげん kara いっだつ しよう to する ひと e no けいこく。かなロ その さき wa...
-art.dontchangebody.name = 身体を改造しなでください.png
+art.dontchangebody.title = それ wa きかい だ。
+art.dontchangebody.description = にんげん kara いつだつ しようとする ひと e no けいこく。かなロ、その さき ni wa いったい…
+art.dontchangebody.name = からだ wo かいぞう し のりで ください.png
 
 art.dontleavefloor.title = せっち no ぎむ
-art.dontleavefloor.description = じゆう e no ちょうやく すら つみ ni なる せかい。わい たち ga つなぎとめられてる no wa、がち de じゅうりょく だけ な no ka？
-art.dontleavefloor.name = 床から離れないでください.png
+art.dontleavefloor.description = じゆう e の ちょうやく すら つみになる せかい。わいたち wo つなぎとめてるのって、ほんとに じゅうりょく だけ なのか？
+art.dontleavefloor.name = ゆか kara はなれ のりで ください.png
 
-essence.qa.title = Essential Question
-essence.qa.q = Q&A「けっきょく、なに ga いいたい no？」
-essence.qa.a1 = その とい wo いだく こと じたい ga、わい no せっけい する Keri「User Experience」no かんせい wo いみ する。
-essence.qa.a2 = こたえ wa、縺ゅ↑縺溘′繝悶Λ繧ｦ繧ｶ繧帝哩縺倥◆迸ｬ髢薙↓縲、<br>縺ｻ繧薙?蟆代＠縺?縺第ｮ九ｋ縲悟ｦ吶↑蠕悟袖縲阪?荳ｭ縺ｫ縺ゅｊ縺ｾ縺ます。
+essence.qa.title = ほんしつてきな とい
+essence.qa.q = Q&A「けっきょく、なに ga いいたいん ですか？」
+essence.qa.a1 = その とい wo もつ こと じたい ga、わい no せっけい した「Yuuzaa たいけん」no かんせいって こと Keri。
+essence.qa.a2 = こたえ wa、じぶん ga Burauzaa wo とじた しゅんかん ni、<br>ほんの すこしだけ のこる「ばぐみたいな あとあじ」no なかに ある。
 
-contact.title = せんりゃく てき あんけいと
+contact.title = せんりゃくてきな Ankeeto
 
-footer.credit = © 2045 T.S - Dedicated to Non-Productive Innovation.
+footer.credit = © 2045 T.S - せいさん ni むすびつか のり かくしん no tame ni。
