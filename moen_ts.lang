@@ -1,1 +1,64 @@
+nav.profile = Profail
+nav.works = Wurks
+nav.philosophy = Filosofi
+nav.skills = Skils
+nav.archive = Arkaiv
+nav.contact = Kontakt
+nav.inquiry = Inkwairi
 
+hero.profile.1 = Pursuin <br><span class="text-zinc-400 italic font-normal">A Shur Sens ov Diskumfort</span> and Teknoloji.
+hero.profile.2 = T.S integreits "miiningles esthetiks" and "non-funkshonal rashonaliti" on þe dijital haraizon.
+
+hero.works.language = NIU LANGWIJ: OS-V
+hero.works.mainproject = MEIN PROJEKT
+hero.works.project.waonjinkoku = Waon Jinkoku
+about.profile.country = Kuntri ov Orijin
+about.profile.specialty = Speshalti
+about.profile.language = Langwij
+about.profile.country.1 = Waon-Jinkoku (Self-Prokleimd)
+about.profile.specialty.1 = Invisibiliti and Ireizhar ov Prezans
+about.profile.language.1 = Japaniz / Bainari / OS-V (Orijinal)
+about.philosophy.title = Bildin Kwait Keios
+about.philosophy.1 = T.S engeidjs in intandjiboul projekts, armd wiþ an owarwelmin sens ov prezans.<br>T.S biliivs in þe dainamik unsurteniti ov "what was posiboul yestardei mei not bi posiboul tudei."<br>T.S resentli divelopsed a niu langwij "OS-V" wiþ its on gramatikal sistem.
+
+works.title = Vishual Fragments
+art.hand.title = Unendin Chein and Difyuzhon ov Self
+art.hand.description = Þe dizaiar and fiar ov "konekshon" whar þe baundriiz ov self bikum ambigyuas and multiplai infinetli.
+art.hand.name = hand.png
+
+art.wall.title = Protest agenst þe Ignorans ov Existans
+art.wall.description = A kwaiat krai tu mak us awair ov þe baundriiz þat ar teiken for grantid.
+art.wall.name = du_not_ignor_þe_woll.png
+
+art.opendoor.title = Disgaizd Posibiliti
+art.opendoor.description = Luks laik its open, but its an informeishon bariar þat kan nevir bi krost.
+art.opendoor.name = opeining_luks_laik_dor.png
+
+art.closedoor.title = Fabrikeitid Despair
+art.closedoor.description = An iluzhon ov an informeishon bariar þat sims tu bi klozd but kan bi owar kum.
+art.closedoor.name = klozing_luks_laik_dor.png
+
+art.dontrunwall.title = Disiplin ov Vertikal Direkshon
+art.dontrunwall.description = Graviti and konvenshon ar tu unriizanaboul prohibishons for þoz who difai þem.
+art.dontrunwall.name = du_not_run_on_þe_woll.png
+
+art.dontsiton.title = Difrans in Direkshon
+art.dontsiton.description = Which is korekt, up or daun? Þe ansar tu þat kuestyen is klozd.
+art.dontsiton.name = du_not_sit_on_þe_siiling.png
+
+art.dontchangebody.title = Þat is a Mashin.
+art.dontchangebody.description = A worning tu þoz who trai tu devieit fram biing hyuman. What laiz biyond...
+art.dontchangebody.name = du_not_modifai_yor_bodi.png
+
+art.dontleavefloor.title = Obligeishon tu Kiip Kontakt wiþ þe Graund
+art.dontleavefloor.description = In a wurld whar iivn þe liip tuwordz friidom is a sin. Ar wi reeli held daun onli bai graviti?
+art.dontleavefloor.name = du_not_liiv_þe_graund.png
+
+essence.qa.title = Esenshal Kuestyen
+essence.qa.q = Q&A "So, what du you wanna sei?"
+essence.qa.a1 = Þe kuestyen itsel is þe komplishon ov þe "yusar ekspiriens" I dizainkaed.
+essence.qa.a2 = Þe ansar is... kan you thinkk bai yorsel?
+
+contact.title = Stratijik Kuestyenair
+
+footer.credit = © 2045 T.S - Dedikeitid tu Non-Praduktiv Inoveishon.
