@@ -17,7 +17,7 @@
     </script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>tailwind.config = { darkMode: ['selector', '[data-theme="dark"]'] };</script>
-    <script defer src="https://ec2045.github.io/scripts/font.js?v=20261125-1" data-lang-path="{lang}_ts.lang" data-languages="eo,moja,langkey,mix,ja,en,moen"></script>
+    <script defer src="src/font.js" data-lang-path="{lang}_ts.lang" data-languages="eo,moja,langkey,mix,ja,en,moen,zh-Hant,zh-Hans,es,ar,ko"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="src/style_3c4deadc.css">
 
@@ -49,7 +49,7 @@
         html { scroll-behavior: smooth; scroll-padding-top: 7rem; }
         body { margin: 0; font-family: 'Inter', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif; }
         section { position: relative; }
-        header > div { padding-right: 6rem; }
+        header > div { padding-inline-end: 6rem; }
         .ts-wordmark { font-family: Georgia, serif; font-size: 2rem; font-weight: 700; letter-spacing: -.07em; white-space: nowrap; }
         .ts-wordmark span { font: 10px/1.5 'Courier New', monospace; letter-spacing: .16em; margin-left: .8rem; }
         header a { color: var(--text-main); }
@@ -65,7 +65,7 @@
         .ts-hero > div > p::before { content: ''; width: 2rem; height: 3px; background: var(--accent); }
         .ts-hero h1 { font-size: clamp(2.4rem,5.6vw,5.4rem); letter-spacing: -.035em; line-height: 1.5; }
         .ts-hero h1 span { color: var(--accent); font-style: normal; }
-        .hero-border { border-left: 3px solid var(--accent); }
+        .hero-border { border-inline-start: 3px solid var(--accent); }
         .hero-border p { color: var(--text-muted); }
         .hero-border a { border: 1px solid var(--text-main); background: transparent; color: var(--text-main); }
         .hero-border a:first-child { background: var(--text-main); color: var(--primary-bg); }
@@ -102,12 +102,18 @@
         #contact { border: 0; }
         #contact .rounded-2xl { border-radius: 0; box-shadow: none; border-color: var(--border-color); background: #fff; }
         footer { background: var(--secondary-bg) !important; color: var(--text-muted) !important; border-top: 1px solid var(--border-color); }
+        [dir="rtl"] header > div { padding-inline: 6rem 2rem; }
+        [dir="rtl"] .hero-border { padding-left: 0; padding-right: 2rem; }
+        [dir="rtl"] .art-card h4, [dir="rtl"] .art-card p,
+        [dir="rtl"] .art-description, [dir="rtl"] #works > div > div:first-child { text-align: start; }
+        [dir="rtl"] .ts-wordmark, [dir="rtl"] .ts-identity { direction: ltr; }
+        [dir="rtl"] .ts-portfolio :is(h1,h2,h3,h4,p,a,footer) { letter-spacing: normal; }
         .fade-in { opacity: 1; transform: none; }
         @media (max-width: 767px) {
-            header > div { padding-left: 1.25rem; }
+            header > div { padding-inline-start: 1.25rem; }
             .ts-wordmark span { font-size: 9px; letter-spacing: .08em; margin-left: .5rem; }
             .ts-hero { min-height: 85svh; padding-inline: 1.5rem; }
-            .hero-border { padding-left: 1.25rem; }
+            .hero-border { padding-inline-start: 1.25rem; }
             .hero-border a { width: 100%; justify-content: center; text-align: center; padding-inline: 1rem; letter-spacing: .08em; }
             #about, #works, #contact { padding: 5rem 1.5rem; }
             #essence { padding: 6rem 1.5rem; }
@@ -129,7 +135,7 @@
         <div class="max-w-7xl mx-auto px-8 h-20 flex justify-between items-center">
             <a href="#top" class="ts-wordmark" aria-label="T.S Portfolio">T.S<span> / PORTFOLIO</span></a>
             <nav class="flex items-center space-x-8 md:space-x-12">
-                <div class="hidden md:flex space-x-12">
+                <div class="hidden md:flex gap-x-8 lg:gap-x-12">
                     <a href="#about"
                         class="text-[0.75rem] font-semibold tracking-widest hover:opacity-50 transition">nav.profile</a>
                     <a href="#works"
@@ -181,7 +187,7 @@
                 <div class="ts-identity mb-8" aria-label="T.S">
                     <span class="ts-identity-index" aria-hidden="true">FIG. 01 / T.S</span>
                     <span class="ts-identity-mark" aria-hidden="true">T.S</span>
-                    <span class="ts-identity-caption" aria-hidden="true">PRESENCE: UNCONFIRMED</span>
+                    <span class="ts-identity-caption" aria-hidden="true" data-lang-key="about.identity">PRESENCE: UNCONFIRMED</span>
                 </div>
                 <dl class="profile-table">
                     <dt>about.profile.country</dt>
@@ -193,7 +199,7 @@
                 </dl>
             </div>
             <div class="lg:col-span-7 flex flex-col justify-center fade-in">
-                <h2 class="text-xs tracking-[0.5em] text-zinc-400 uppercase mb-4 font-bold">01 / THE PHILOSOPHY</h2>
+                <h2 class="text-xs tracking-[0.5em] text-zinc-400 uppercase mb-4 font-bold" data-lang-key="about.section">01 / THE PHILOSOPHY</h2>
                 <h3 class="text-4xl font-bold serif mb-8">about.philosophy.title</h3>
                 <p class="text-zinc-500 mb-8 leading-loose text-justify">
                     about.philosophy.1
@@ -206,7 +212,7 @@
     <section id="works" class="py-32 px-8 border-t border-zinc-100 dark:border-zinc-800">
         <div class="max-w-7xl mx-auto">
             <div class="text-center mb-20 fade-in">
-                <h2 class="text-xs tracking-[0.5em] text-zinc-400 uppercase mb-4 font-bold">02 / ARTISTIC FRAGMENTS</h2>
+                <h2 class="text-xs tracking-[0.5em] text-zinc-400 uppercase mb-4 font-bold" data-lang-key="works.section">02 / ARTISTIC FRAGMENTS</h2>
                 <h3 class="text-4xl font-bold serif">works.title</h3>
             </div>
 
