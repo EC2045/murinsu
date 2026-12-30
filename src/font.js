@@ -380,7 +380,7 @@
 
       .setting-group { margin-bottom: 22px !important; }
       .setting-group:last-child { margin-bottom: 0 !important; }
-      
+
       .setting-label {
         display: block !important;
         padding-left: 10px !important;
