@@ -34,7 +34,7 @@
   const LANG_OPTIONS = scriptOptions ? Object.fromEntries(Object.entries(ALL_LANG_OPTIONS).filter(([code]) => scriptOptions.includes(code))) : ALL_LANG_OPTIONS;
   const LANG_DEFAULT = Object.keys(LANG_OPTIONS)[0]; // 最初のキーがデフォルト
 
-  const originalArtworkLanguages = new Set(['zh-Hant', 'zh-Hans', 'es', 'ar', 'ko']);
+  const localizedArtworkLanguages = new Set(['zh-Hant', 'zh-Hans', 'es', 'ar', 'ko']);
 
   // ---- 言語システム ----
 
@@ -114,7 +114,7 @@
 
       if (langCode === 'ja' || langCode === 'en') {
         state.langDataCache[langCode] = state.langData;
-      } else if (langCode === 'moja' || langCode === 'moen' || originalArtworkLanguages.has(langCode)) {
+      } else if (langCode === 'moja' || langCode === 'moen' || localizedArtworkLanguages.has(langCode)) {
         const baseLang = langCode === 'moen' ? 'en' : 'ja';
         await loadBaseLangData(baseLang);
         if (request !== languageRequest) return;
@@ -195,7 +195,7 @@
     //    mojaの時はja、moenの時はenのlangファイルのファイル名を参照する
     const currentLang = state.settings.lang || 'ja';
     const baseLang = currentLang === 'moen' ? 'en' :
-      currentLang === 'moja' || originalArtworkLanguages.has(currentLang) ? 'ja' : null;
+      currentLang === 'moja' || localizedArtworkLanguages.has(currentLang) ? 'ja' : null;
     document.querySelectorAll('img[data-lang-img]').forEach(img => {
       const key = img.getAttribute('data-lang-img');
       const dirPattern = img.getAttribute('data-lang-img-dir');
@@ -205,7 +205,15 @@
       if (!filename) return;
 
       const dir = dirPattern.replace('{lang}', baseLang || currentLang.replace("langkey", "ja"));
-      img.src = dir + filename.trim();
+      const sign = img.closest('.art-sign');
+      if (sign) {
+        const headingKey = key.replace(/\.name$/, '.sign.heading');
+        const localized = localizedArtworkLanguages.has(currentLang) && Boolean(state.langData[headingKey]);
+        sign.classList.toggle('is-localized', localized);
+        sign.querySelector('.art-sign-copy').hidden = !localized;
+      }
+      const url = new URL(dir + filename.trim(), document.baseURI).href;
+      if (img.src !== url) img.src = url;
       img.alt = state.langData[key.replace(/\.name$/, ".title")] || filename.trim();
     });
   }
