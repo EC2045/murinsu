@@ -92,6 +92,19 @@
         .art-card:hover { transform: translateY(-4px); border-color: var(--accent); }
         .art-image-wrapper { border: 1px solid var(--border-color); background: #fff; }
         .art-image-wrapper img, [data-theme='dark'] .art-image-wrapper img { filter: none; }
+        .art-sign-picture { display: contents; }
+        .art-sign.is-localized {
+            flex-direction: column; justify-content: flex-start; align-items: stretch;
+            aspect-ratio: auto; min-height: 0; color: #161616;
+        }
+        .is-localized .art-sign-picture {
+            display: block; aspect-ratio: var(--art-crop); overflow: hidden;
+        }
+        .is-localized .art-sign-picture img { display: block; height: auto; }
+        .art-sign-copy { padding: .25rem .9rem 1rem; text-align: start; line-height: 1.5; overflow-wrap: anywhere; }
+        .art-sign-copy strong { display: block; margin-bottom: .35rem; }
+        .art-sign-copy div { font-size: .875rem; }
+        .art-sign-copy em { color: #a52e25; font-style: normal; font-weight: 700; }
         .art-card h4 { text-align: left; justify-content: flex-start; font-size: 1.2rem; }
         .art-card p { text-align: left; justify-content: flex-start; }
         .art-description { border-color: var(--accent); font-style: normal; overflow-wrap: anywhere; }
@@ -239,12 +252,18 @@
                 <!-- Fragment 02 -->
                 <div class="fade-in art-container text-center">
                     <div class="art-card group">
-                        <div class="art-image-wrapper">
-                            <img src="./images_ja/壁を無視しないでください.png" alt="壁を無視しないでください.png"
-                                class="transition duration-700" loading="lazy" decoding="async"
-                                data-lang-img="art.wall.name"
-                                data-lang-img-dir="./images_{lang}/"
-                                onerror="this.src='https://via.placeholder.com/300x400?text=Wall'">
+                        <div class="art-image-wrapper art-sign" style="--art-crop: 274 / 201">
+                            <div class="art-sign-picture">
+                                <img src="./images_ja/壁を無視しないでください.png" alt="壁を無視しないでください.png"
+                                    class="transition duration-700" loading="lazy" decoding="async"
+                                    data-lang-img="art.wall.name"
+                                    data-lang-img-dir="./images_{lang}/"
+                                    onerror="this.src='https://via.placeholder.com/300x400?text=Wall'">
+                            </div>
+                            <div class="art-sign-copy" hidden>
+                                <strong data-lang-key="art.wall.sign.heading"></strong>
+                                <div data-lang-key="art.wall.sign.body"></div>
+                            </div>
                         </div>
                         <h4 class="text-xl font-bold serif mb-3 min-h-[3.5rem] flex items-center justify-center">
                             art.wall.title</h4>
@@ -258,12 +277,18 @@
                 <!-- Fragment 03 -->
                 <div class="fade-in art-container text-center">
                     <div class="art-card group">
-                        <div class="art-image-wrapper">
-                            <img src="./images_ja/開いているふりをするドア.png" alt="開いているふりをするドア.png"
-                                class="transition duration-700" loading="lazy" decoding="async"
-                                data-lang-img="art.opendoor.name"
-                                data-lang-img-dir="./images_{lang}/"
-                                onerror="this.src='https://via.placeholder.com/300x400?text=Door'">
+                        <div class="art-image-wrapper art-sign" style="--art-crop: 273 / 199">
+                            <div class="art-sign-picture">
+                                <img src="./images_ja/開いているふりをするドア.png" alt="開いているふりをするドア.png"
+                                    class="transition duration-700" loading="lazy" decoding="async"
+                                    data-lang-img="art.opendoor.name"
+                                    data-lang-img-dir="./images_{lang}/"
+                                    onerror="this.src='https://via.placeholder.com/300x400?text=Door'">
+                            </div>
+                            <div class="art-sign-copy" hidden>
+                                <strong data-lang-key="art.opendoor.sign.heading"></strong>
+                                <div data-lang-key="art.opendoor.sign.body"></div>
+                            </div>
                         </div>
                         <h4 class="text-xl font-bold serif mb-3 min-h-[3.5rem] flex items-center justify-center">
                             art.opendoor.title</h4>
@@ -277,12 +302,18 @@
                 <!-- Fragment 03-2 -->
                 <div class="fade-in art-container text-center">
                     <div class="art-card group">
-                        <div class="art-image-wrapper">
-                            <img src="./images_ja/閉じてるふりをするドア.png" alt="閉じてるふりをするドア.png"
-                                class="transition duration-700" loading="lazy" decoding="async"
-                                data-lang-img="art.closedoor.name"
-                                data-lang-img-dir="./images_{lang}/"
-                                onerror="this.src='https://via.placeholder.com/300x400?text=Door'">
+                        <div class="art-image-wrapper art-sign" style="--art-crop: 827 / 587">
+                            <div class="art-sign-picture">
+                                <img src="./images_ja/閉じてるふりをするドア.png" alt="閉じてるふりをするドア.png"
+                                    class="transition duration-700" loading="lazy" decoding="async"
+                                    data-lang-img="art.closedoor.name"
+                                    data-lang-img-dir="./images_{lang}/"
+                                    onerror="this.src='https://via.placeholder.com/300x400?text=Door'">
+                            </div>
+                            <div class="art-sign-copy" hidden>
+                                <strong data-lang-key="art.closedoor.sign.heading"></strong>
+                                <div data-lang-key="art.closedoor.sign.body"></div>
+                            </div>
                         </div>
                         <h4 class="text-xl font-bold serif mb-3 min-h-[3.5rem] flex items-center justify-center">
                             art.closedoor.title</h4>
@@ -296,12 +327,18 @@
                 <!-- Fragment 04 -->
                 <div class="fade-in art-container text-center">
                     <div class="art-card group">
-                        <div class="art-image-wrapper">
-                            <img src="./images_ja/壁を走るな.png" alt="壁を走るな.png"
-                                class="transition duration-700" loading="lazy" decoding="async"
-                                data-lang-img="art.dontrunwall.name"
-                                data-lang-img-dir="./images_{lang}/"
-                                onerror="this.src='https://via.placeholder.com/300x400?text=Run'">
+                        <div class="art-image-wrapper art-sign" style="--art-crop: 273 / 187">
+                            <div class="art-sign-picture">
+                                <img src="./images_ja/壁を走るな.png" alt="壁を走るな.png"
+                                    class="transition duration-700" loading="lazy" decoding="async"
+                                    data-lang-img="art.dontrunwall.name"
+                                    data-lang-img-dir="./images_{lang}/"
+                                    onerror="this.src='https://via.placeholder.com/300x400?text=Run'">
+                            </div>
+                            <div class="art-sign-copy" hidden>
+                                <strong data-lang-key="art.dontrunwall.sign.heading"></strong>
+                                <div data-lang-key="art.dontrunwall.sign.body"></div>
+                            </div>
                         </div>
                         <h4 class="text-xl font-bold serif mb-3 min-h-[3.5rem] flex items-center justify-center">
                             art.dontrunwall.title
@@ -316,12 +353,18 @@
                 <!-- Fragment 05 -->
                 <div class="fade-in art-container text-center">
                     <div class="art-card group">
-                        <div class="art-image-wrapper">
-                            <img src="./images_ja/天井に座らないでください.png" alt="天井に座らないでください.png"
-                                class="transition duration-700" loading="lazy" decoding="async"
-                                data-lang-img="art.dontsiton.name"
-                                data-lang-img-dir="./images_{lang}/"
-                                onerror="this.src='https://via.placeholder.com/300x400?text=Ceiling'">
+                        <div class="art-image-wrapper art-sign" style="--art-crop: 405 / 244">
+                            <div class="art-sign-picture">
+                                <img src="./images_ja/天井に座らないでください.png" alt="天井に座らないでください.png"
+                                    class="transition duration-700" loading="lazy" decoding="async"
+                                    data-lang-img="art.dontsiton.name"
+                                    data-lang-img-dir="./images_{lang}/"
+                                    onerror="this.src='https://via.placeholder.com/300x400?text=Ceiling'">
+                            </div>
+                            <div class="art-sign-copy" hidden>
+                                <strong data-lang-key="art.dontsiton.sign.heading"></strong>
+                                <div data-lang-key="art.dontsiton.sign.body"></div>
+                            </div>
                         </div>
                         <h4 class="text-xl font-bold serif mb-3 min-h-[3.5rem] flex items-center justify-center">
                             art.dontsiton.title
@@ -336,12 +379,18 @@
                 <!-- Fragment 06 -->
                 <div class="fade-in art-container text-center">
                     <div class="art-card group">
-                        <div class="art-image-wrapper">
-                            <img src="./images_ja/身体を改造しなでください.png" alt="身体を改造しなでください.png"
-                                class="transition duration-700" loading="lazy" decoding="async"
-                                data-lang-img="art.dontchangebody.name"
-                                data-lang-img-dir="./images_{lang}/"
-                                onerror="this.src='https://via.placeholder.com/300x400?text=Body'">
+                        <div class="art-image-wrapper art-sign" style="--art-crop: 410 / 272">
+                            <div class="art-sign-picture">
+                                <img src="./images_ja/身体を改造しなでください.png" alt="身体を改造しなでください.png"
+                                    class="transition duration-700" loading="lazy" decoding="async"
+                                    data-lang-img="art.dontchangebody.name"
+                                    data-lang-img-dir="./images_{lang}/"
+                                    onerror="this.src='https://via.placeholder.com/300x400?text=Body'">
+                            </div>
+                            <div class="art-sign-copy" hidden>
+                                <strong data-lang-key="art.dontchangebody.sign.heading"></strong>
+                                <div data-lang-key="art.dontchangebody.sign.body"></div>
+                            </div>
                         </div>
                         <h4 class="text-xl font-bold serif mb-3 min-h-[3.5rem] flex items-center justify-center">
                             art.dontchangebody.title
@@ -356,12 +405,18 @@
 
                 <div class="fade-in art-container text-center">
                     <div class="art-card group">
-                        <div class="art-image-wrapper">
-                            <img src="./images_ja/床から離れないでください.png" alt="床から離れないでください.png"
-                                class="transition duration-700" loading="lazy" decoding="async"
-                                data-lang-img="art.dontleavefloor.name"
-                                data-lang-img-dir="./images_{lang}/"
-                                onerror="this.src='https://via.placeholder.com/300x400?text=Ground'">
+                        <div class="art-image-wrapper art-sign" style="--art-crop: 640 / 474">
+                            <div class="art-sign-picture">
+                                <img src="./images_ja/床から離れないでください.png" alt="床から離れないでください.png"
+                                    class="transition duration-700" loading="lazy" decoding="async"
+                                    data-lang-img="art.dontleavefloor.name"
+                                    data-lang-img-dir="./images_{lang}/"
+                                    onerror="this.src='https://via.placeholder.com/300x400?text=Ground'">
+                            </div>
+                            <div class="art-sign-copy" hidden>
+                                <strong data-lang-key="art.dontleavefloor.sign.heading"></strong>
+                                <div data-lang-key="art.dontleavefloor.sign.body"></div>
+                            </div>
                         </div>
                         <h4 class="text-xl font-bold serif mb-3 min-h-[3.5rem] flex items-center justify-center">
                             art.dontleavefloor.title
