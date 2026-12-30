@@ -138,7 +138,7 @@
     }
     apply(true);
   }
-  window.EC_I18N = {setLanguage:choose,getLanguage:()=>activeLanguage};
+  window.EC_I18N = {setLanguage:choose,getLanguage:()=>activeLanguage,translate};
   function mountControls() {
     const nativeControl = document.querySelector('#lang-select,#rac-lang-sel');
     if (nativeControl) {
